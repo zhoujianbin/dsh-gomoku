@@ -24,9 +24,14 @@ In the DSH Web UI, open the **Plugins** page, choose to install an external bund
 github:zhoujianbin/dsh-gomoku
 ```
 
-> Latest commit: `d0907230d3cd4a4fde76480c5503922405181f1b`.
-> For DSH to treat it as an *updatable* git bundle, pin that commit:
-> `github:zhoujianbin/dsh-gomoku#d0907230d3cd4a4fde76480c5503922405181f1b`
+> To keep DSH able to update the bundle, pin a full commit. Get the current one:
+>
+> ```bash
+> git ls-remote https://github.com/zhoujianbin/dsh-gomoku HEAD
+> ```
+>
+> then use `github:zhoujianbin/dsh-gomoku#<sha>`. The branch form
+> `github:zhoujianbin/dsh-gomoku` also installs, but DSH will not offer one-click updates.
 
 ### By asking your agent
 

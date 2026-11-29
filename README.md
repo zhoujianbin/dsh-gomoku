@@ -24,9 +24,13 @@
 github:zhoujianbin/dsh-gomoku
 ```
 
-> 当前仓库最新提交：`d0907230d3cd4a4fde76480c5503922405181f1b`。
-> 想让 DSH 把它当作「可更新」的 git 组合包，请用固定提交：
-> `github:zhoujianbin/dsh-gomoku#d0907230d3cd4a4fde76480c5503922405181f1b`
+> 取当前提交号后使用固定写法，DSH 才会把它当作「可更新」的 git 组合包：
+>
+> ```bash
+> git ls-remote https://github.com/zhoujianbin/dsh-gomoku HEAD
+> ```
+>
+> 然后把得到的 40 位提交号拼成 `github:zhoujianbin/dsh-gomoku#<提交号>`。分支写法 `github:zhoujianbin/dsh-gomoku` 也能安装，但 DSH 不提供一键更新。
 
 ### 方式二：让 Agent 安装
 
