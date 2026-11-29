@@ -1,6 +1,6 @@
 {
   "name": "dsh-gomoku",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "A floating Gomoku (five-in-a-row) board for the DeepSeek Harness Web UI, with a heuristic human-vs-AI opponent.",
   "type": "module",
   "license": "MIT",
@@ -38,7 +38,7 @@
     "docs"
   ],
   "scripts": {
-    "test": "node test/selftest.cjs"
+    "test": "node test/selftest.cjs && node test/package-shape.cjs"
   },
   "dsh": {
     "bundle": {
