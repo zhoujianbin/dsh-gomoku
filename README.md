@@ -24,8 +24,9 @@
 github:zhoujianbin/dsh-gomoku
 ```
 
-> 把 `OWNER` 换成仓库归属者。想让 DSH 把它当作「可更新」的 git 组合包（而不仅是安装），
-> 请使用固定提交的写法：`github:zhoujianbin/dsh-gomoku#<40位提交号>`。
+> 当前仓库最新提交：`d0907230d3cd4a4fde76480c5503922405181f1b`。
+> 想让 DSH 把它当作「可更新」的 git 组合包，请用固定提交：
+> `github:zhoujianbin/dsh-gomoku#d0907230d3cd4a4fde76480c5503922405181f1b`
 
 ### 方式二：让 Agent 安装
 

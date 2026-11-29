@@ -24,8 +24,9 @@ In the DSH Web UI, open the **Plugins** page, choose to install an external bund
 github:zhoujianbin/dsh-gomoku
 ```
 
-> Replace `OWNER` with the repository owner. For DSH to treat it as an *updatable*
-> git bundle, pin a full commit: `github:zhoujianbin/dsh-gomoku#<40-character-sha>`.
+> Latest commit: `d0907230d3cd4a4fde76480c5503922405181f1b`.
+> For DSH to treat it as an *updatable* git bundle, pin that commit:
+> `github:zhoujianbin/dsh-gomoku#d0907230d3cd4a4fde76480c5503922405181f1b`
 
 ### By asking your agent
 
