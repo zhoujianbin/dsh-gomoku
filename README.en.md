@@ -88,6 +88,12 @@ Tune difficulty through `LEVELS` at the top of `client.js`: `depth`, `width` (ca
 
 Targets the DeepSeek Harness Client plugin slot `shell.overlay` and the locale service, using only `--dsw-alias-*` design tokens. Verified on DSH Desktop. The plugin declares `inject: ['slots', 'locale']`, which keeps it on the Chinese dictionary even when the locale service becomes available later during activation.
 
+## Troubleshooting
+
+**Activation fails with `Cannot find package '@local/gomoku'`**: that is a defect in 1.0.3 and earlier — the bundle's Loader row still named the private package. Uninstall it, install 1.0.4 or newer with the spec above, and restart DSH.
+
+**`git ls-remote` times out or resets during install**: the network cannot reach GitHub directly. Point git at a working proxy, for example `git config --global http.proxy socks5h://127.0.0.1:1080` (adjust the port).
+
 ## License
 
 [MIT](LICENSE). The icon and board artwork are original to this repository.

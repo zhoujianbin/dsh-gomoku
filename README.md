@@ -87,6 +87,12 @@ node test/selftest.cjs   # 规则、必胜必堵、悔棋、战绩持久化、�
 
 面向 DeepSeek Harness Web / Desktop 的 Client 插件槽位（`shell.overlay`）与 locale 服务，使用标准 `--dsw-alias-*` 令牌。已在 DSH Desktop 上实测；插件以 `inject: ['slots', 'locale']` 声明依赖，避免语言服务注入时序变化导致的回退。
 
+## 排错
+
+**启用失败 / `Cannot find package '@local/gomoku'`**：这是 1.0.3 及更早发布版的缺陷——包的 Loader 行仍写着私有包名。请卸载后安装 1.0.4 或更高版本（安装 spec 见上），然后重启 DSH。
+
+**安装时 `git ls-remote` 超时或 `ECONNRESET`**：网络无法直连 GitHub。请为 git 配置可用的代理，例如 `git config --global http.proxy socks5h://127.0.0.1:1080`（端口按你的代理调整）。
+
 ## 许可
 
 [MIT](LICENSE)。图标与棋盘绘制为本仓库原创。
